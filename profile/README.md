@@ -4,7 +4,7 @@
 
 Customers—and the AI assistants researching on their behalf—no longer wait days for contact-form replies. [Zervice](https://www.zervice.us) layers on top of your existing website (WordPress, Shopify, Wix, Webflow, or custom) to deliver verified answers, guarded quote and booking workflows, and native Agentic Web discovery.
 
-🌐 **Website:** [zervice.us](https://www.zervice.us) &nbsp;|&nbsp; 📖 **Docs:** [zervice.us/docs](https://www.zervice.us/docs) &nbsp;|&nbsp; 🤝 **Partners:** [zervice.us/partners](https://www.zervice.us/partners)
+🌐 **Website:** [www.zervice.us](https://www.zervice.us) &nbsp;|&nbsp; 📖 **Docs:** [www.zervice.us/docs](https://www.zervice.us/docs) &nbsp;|&nbsp; 🤝 **Partners:** [www.zervice.us/partners](https://www.zervice.us/partners)
 
 ---
 
